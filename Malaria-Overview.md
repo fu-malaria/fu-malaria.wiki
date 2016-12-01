@@ -41,7 +41,7 @@ In the image gallery [http://www.cdc.gov/dpdx/malaria/gallery.html](http://www.c
 + Gametocytes
 + Schizonts
 
-A complete thesis [Automatic Malaria Diagnosis through Microscopy Imaging](http://cmp.felk.cvut.cz/ftp/articles/kybic/Springl2009.pdf) has examples of these 3 main stages.
+A complete thesis [Automatic Malaria Diagnosis through Microscopy Imaging](http://cmp.felk.cvut.cz/ftp/articles/kybic/Springl2009.pdf) has examples of these stages.
 
 ## Some Existed Works:
 + [Automatic Malaria Diagnosis through Microscopy Imaging](http://cmp.felk.cvut.cz/ftp/articles/kybic/Springl2009.pdf)
