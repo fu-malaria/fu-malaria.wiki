@@ -40,7 +40,7 @@ Dispose of waste observing all local, state, provincial or national regulations.
 Safety Data Sheet and product labeling for any updated risk, hazard or safety information.
 
 
-_______________________________________________ PROCEDURE _______________________________________________
+_______________________________________________ PROCEDURE_______________________________________________
 SPECIMEN COLLECTION
 	 It is recommended that specimen collection be carried out in accordance with CLSI
 document M29-A3. No known test method can offer complete assurance that blood
@@ -81,7 +81,7 @@ Quick Stain Giemsa
 3.	 Rinse in deionized water.
 4.	 Air dry and evaluate.
 
-________________________________________PERFORMANCE CHARACTERISTICS ______________________________
+________________________________________PERFORMANCE CHARACTERISTICS______________________________
 	 Nuclei will be varying shades of purple. Cytoplasmic staining will be varying shades
 of blue to light pink. Fine reddish to lilac granules may be present in cytoplasm of
 some cell types. Basophils will demonstrate dark blue black granules in the cytoplasm.
@@ -89,7 +89,8 @@ Eosinophils will demonstrate bright orange granules in the cytoplasm. Red blood 
 should be pink to orange.1
 	 If observed results vary from expected results, please contact Sigma-Aldrich
 Technical Service for assistance.
-_______________________________________________REFERENCES _______________________________________________
+
+_______________________________________________REFERENCES_______________________________________________
 1.	 Hematology: Principles and Procedures, Sixth Edition, Brown AB, Lea & Febiger, Philadelphia 1993 p101
 TRIZMA is a registered trademark of Sigma-Aldrich Co. LLC
 2014 Sigma-Aldrich Co. LLC. All rights reserved. SIGMA-ALDRICH is a trademark of
