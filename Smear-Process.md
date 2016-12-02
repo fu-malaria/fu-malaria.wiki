@@ -1,5 +1,5 @@
 
-_______________________________________________INTENDED USE _______________________________________________
+_______________________________________________INTENDED USE________________________________________
 	 Giemsa and May Grünwald solutions are intended for use in staining blood films or
 bone marrow films. Solutions are for “In Vitro Diagnostic Use.”
 	 Giemsa stain is a buffered thiazine-eosinate solution designed to provide coloration of
