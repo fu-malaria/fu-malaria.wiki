@@ -1,4 +1,5 @@
 ## Current Result: ThinBlood smears
+Malaria and other stained fragments marked in black
 ___
 
 ## Pf_MaurersA.jpg
